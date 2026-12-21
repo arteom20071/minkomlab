@@ -1,0 +1,1 @@
+import{t as e}from"./catalogFilters.C0bG3OOZ.js";var t=document.querySelector(`#catalog-back`),n=new URL(t.href),r=n.searchParams.get(`category`),i=new URLSearchParams(location.search);for(let t of Object.keys(e[r])){let e=i.get(t);e&&n.searchParams.set(t,e)}t.href=n.href;

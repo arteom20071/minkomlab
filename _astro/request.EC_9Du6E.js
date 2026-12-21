@@ -1,0 +1,1 @@
+var e=e=>e.toLowerCase().replace(/ё/g,`е`).replace(/[^a-zа-я0-9]/g,``),t=e=>typeof e==`string`&&/^[1-9]\d{0,3}$/.test(e);export{t as n,e as t};
