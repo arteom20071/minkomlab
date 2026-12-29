@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#004cdf"/><path stroke="white" fill="none" stroke-width="3" d="M6 24V8l10 12L26 8v16"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 210">
+  <title>МИНКОМлаб</title>
+  <style>
+    rect { fill: none }
+    @media (prefers-color-scheme: dark) { rect { fill: white } }
+  </style>
+  <rect width="210" height="210" rx="32"/>
+  <g stroke-linejoin="round" stroke-width="3">
+    <path fill="#82cff9" stroke="#82cff9" d="
+      M29 9 Q50 11 76 21 L62 61 Q41 56 24 55 Z
+      M91 27 Q112 36 129 47 L105 80 L73 66 Z
+      M141 55 Q154 65 163 76 L137 102 L115 85 Z
+      M171 85 Q178 94 181 103 L157 121 L144 108 Z
+      M186 113 L190 129 L168 141 L163 129 Z"/>
+    <path fill="#4336f5" stroke="#4336f5" d="
+      M71 77 Q85 81 101 89 L84 116 L61 108 Z
+      M112 94 L132 107 L111 127 L94 119 Z
+      M139 114 L152 127 L130 142 L119 134 Z
+      M157 134 L161 146 L139 156 L135 149 Z
+      M162 154 L159 164 L139 171 L140 163 Z"/>
+    <path fill="#080d72" stroke="#080d72" d="
+      M87 127 L103 134 L87 151 L74 146 Z
+      M110 138 L122 146 L103 160 L94 154 Z
+      M128 152 L132 161 L110 169 L108 165 Z
+      M133 168 L132 174 L112 180 L112 175 Z
+      M130 181 L125 187 L108 190 L111 186 Z
+      M119 193 Q101 204 72 204 Q92 202 103 196 Z"/>
+  </g>
+</svg>
