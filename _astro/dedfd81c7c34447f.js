@@ -1,0 +1,1 @@
+var e=_0x2f87df=>_0x2f87df['toLowerCase']()['replace'](/ё/g,'е')['replace'](/[^a-zа-я0-9]/g,''),t=_0x4787ce=>typeof _0x4787ce=='string'&&/^[1-9]\d{0,3}$/['test'](_0x4787ce);export{t as n,e as t};
